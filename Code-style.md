@@ -14,8 +14,8 @@ We use the `black` code formatter with 79 character line limits. We also adopt t
 
 **DO:**
 ```python
-# This line is really long this line is really long this line is really long this line is really long
-# this line is really long
+# This line is really long this line is really long this line is really long
+# this line is really long this line is really long
 ```
 
 # Functions
