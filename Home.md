@@ -1,0 +1,1 @@
+This wiki is intended primarily for contributors, to clarify styles and procedures to make contributing as easy as possible.
