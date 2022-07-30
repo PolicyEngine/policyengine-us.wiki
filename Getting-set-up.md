@@ -32,3 +32,5 @@ The only thing left to install is OpenFisca US. Open a terminal and type:
 
 ```git clone https://github.com/PolicyEngine/openfisca-us```
 
+Then, open the `openfisca-us` folder (not the `openfisca_us` folder inside it) with Visual Studio Code (it'll be wherever your terminal is pointing). On my Ubuntu machine I can helpfully just run `code openfisca-us` after running the `git clone` command, but this might not be available on every machine.
+
