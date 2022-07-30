@@ -1,5 +1,3 @@
-# Contributing: how to get set up
-
 ### Installation
 
 First, make sure you have the following installed:
